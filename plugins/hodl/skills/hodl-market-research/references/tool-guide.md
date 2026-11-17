@@ -86,7 +86,7 @@ Tool tạo đơn chỉ tạo đơn **chờ** và trả link; người dùng tự
 | `delete_portfolio_deal` | Beginner · ghi | Xoá hẳn một lệnh | `deal_id` |
 | `get_system_portfolio` | **Loyalty** | Danh mục HODL.VN đang nắm: rổ, từng lô kèm cắt lỗ / chốt lời, lệnh chờ mua | `horizon` long / T+ |
 | `get_system_portfolio_performance` | **Loyalty** | Hiệu suất danh mục HODL.VN theo tháng / quý / năm | `horizon`, `group` month/quarter/year, `date_from`, `date_to` (mặc định 12 tháng) |
-| `simulate_accumulation` | Free (1 mã; Beginner+ ≤ 10 mã) | Mô phỏng mua định kỳ trên giá quá khứ: vốn, giá trị, lãi, lợi suất năm | `legs` (mã + số cổ phiếu mỗi kỳ), `cadence`, `start_date`, `fee_percent` (mặc định 0,15), `months` |
+| `simulate_accumulation` | Free (1 mã; Beginner+ ≤ 10 mã) | Mô phỏng mua định kỳ trên giá quá khứ: vốn, giá trị, lãi, lợi suất năm | `legs` (mã + số cổ phiếu mỗi kỳ), `cadence`, `start_date`, `end_date` (Tới ngày, bỏ trống = phiên mới nhất; Mỗi ngày tối đa 5 năm giữa hai ngày), `fee_percent` (mặc định 0,15), `months` |
 | `list_accumulation_plans` | Beginner | Kế hoạch tích sản đã lưu | — |
 | `create_accumulation_plan` | Beginner · ghi | Lưu kế hoạch để app nhắc mỗi kỳ | `name`, `cadence`, `start_date`, `legs`, `months` |
 | `update_accumulation_plan` | Beginner · ghi | Sửa / tạm dừng (`active: false`) kế hoạch; `legs` mới THAY THẾ toàn bộ | `plan_id` + trường cần đổi |
