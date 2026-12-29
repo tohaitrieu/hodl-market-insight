@@ -19,73 +19,10 @@ Client chưa hỗ trợ OAuth (Cursor, VS Code bản cũ, Gemini và AI web khá
 
 ## 2. Cài đặt
 
-### Claude Code — plugin (MCP + skill)
+- **Claude.ai / Claude Desktop:** mở [HODL.VN trong danh bạ Claude](https://claude.ai/directory/hodl-vn), bấm Connect rồi đăng nhập HODL.VN. Không cần key hay URL.
+- **Claude Code, ChatGPT, Cursor, VS Code, Gemini và client khác:** hướng dẫn từng bước, kèm cấu hình điền sẵn, ở trang [Kết nối AI](https://hodl.vn/tai-khoan/ket-noi-ai) (đăng nhập) và [hodl.vn/ai](https://hodl.vn/ai).
 
-```bash
-claude plugin marketplace add tohaitrieu/hodl-market-insight
-claude plugin install hodl@hodl-market-insight
-```
-
-Lần đầu dùng, gõ `/mcp` → chọn `hodl` → **Authenticate** → đăng nhập HODL.VN trên trình duyệt.
-
-Chỉ cần MCP, không cần skill:
-
-```bash
-claude mcp add --transport http hodl https://mcp.hodl.vn/mcp
-```
-
-### Claude.ai / Claude Desktop — connector chính chủ
-
-Claude Desktop:
-
-1. Mở **Settings**
-2. Chọn **Customize**
-3. Tìm **HODL.VN**
-4. Kết nối và xác thực (đăng nhập HODL.VN → Đồng ý). Không cần key hay URL.
-
-Claude.ai trên web: mở **https://claude.ai/directory/hodl-vn** → Connect.
-
-Thêm skill: tải [bản zip của thư mục skill](plugins/hodl/skills/hodl-market-research) (nén cả thư mục `hodl-market-research`) → Settings → Capabilities → Skills → Upload skill.
-
-### ChatGPT (web)
-
-1. Settings → Apps → Advanced settings → bật **Developer mode**
-2. Create app → Name: `HODL.VN`
-3. MCP Server URL: `https://mcp.hodl.vn/mcp`
-4. Authentication: **OAuth** → đăng nhập HODL.VN → Đồng ý.
-
-### Gemini và AI web khác (không hỗ trợ OAuth)
-
-Dùng **URL kết nối riêng** (dạng `https://mcp.hodl.vn/mcp/k/…`), sao chép tại Tài khoản → Kết nối AI.
-
-### Cursor — `~/.cursor/mcp.json` (API key)
-
-```json
-{
-  "mcpServers": {
-    "hodl": {
-      "url": "https://mcp.hodl.vn/mcp",
-      "headers": { "Authorization": "Bearer hodl_..." }
-    }
-  }
-}
-```
-
-### VS Code — `.vscode/mcp.json` (API key)
-
-```json
-{
-  "servers": {
-    "hodl": {
-      "type": "http",
-      "url": "https://mcp.hodl.vn/mcp",
-      "headers": { "Authorization": "Bearer hodl_..." }
-    }
-  }
-}
-```
-
-> URL kết nối riêng chứa key — đừng chia sẻ. Lộ key thì xoay key mới tại Tài khoản → Kết nối AI.
+URL kết nối riêng chứa key: đừng chia sẻ. Lộ key thì xoay key mới ở cùng trang.
 
 ## 3. Hỏi thử
 
@@ -112,8 +49,7 @@ Bảng đầy đủ, luôn cập nhật: https://hodl.vn/ai
 HODL.VN market data inside your AI assistant: Vietnamese stocks, VN-Index, Vietnamese and world macro, Bitcoin/Ethereum/Solana/gold ETF flows, forex, crypto, commodities and HODL.VN analysis — every answer cites its source.
 
 1. Claude.ai / Claude Desktop: install the official **HODL.VN connector** from the Claude directory — https://claude.ai/directory/hodl-vn — and sign in with a HODL.VN account. Endpoint `https://mcp.hodl.vn/mcp` supports **OAuth 2.1** (issuer `https://hodl.vn`), so ChatGPT and Claude Code connect the same way — no key needed.
-2. Claude Code: `claude plugin marketplace add tohaitrieu/hodl-market-insight` then `claude plugin install hodl@hodl-market-insight`, then `/mcp` → hodl → Authenticate.
-3. Clients without OAuth (Cursor, VS Code, Gemini…): use a free API key (`Authorization: Bearer <key>`) or your personal connection URL from https://hodl.vn/tai-khoan/ket-noi-ai.
+2. Claude Code, Cursor, VS Code, Gemini and other clients: step-by-step setup is on the [Connect AI page](https://hodl.vn/tai-khoan/ket-noi-ai) (sign in) and at [hodl.vn/ai](https://hodl.vn/ai). Clients without OAuth use a free API key or a personal connection URL from the same page.
 
 63 tools: market data is read-only; with the signed-in user's request (and the client's confirmation prompt) tools can also add/edit/delete that user's own watchlists, price alerts, portfolio deals and accumulation plans, save HODL Lab scripts, publish posts, chart ideas and replies in the public HODL.VN community under that user's name, and create pending checkout orders whose payment happens on hodl.vn. Nothing changes other users' data.
 

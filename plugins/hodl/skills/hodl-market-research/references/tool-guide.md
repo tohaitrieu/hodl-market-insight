@@ -1,6 +1,6 @@
 # Cẩm nang 63 tool của MCP server hodl
 
-Danh sách luôn cập nhật: https://hodl.vn/ai. Mỗi kết quả có dạng `{data, source{name, attribution, url, as_of}, disclaimer}`.
+Danh sách luôn cập nhật: https://hodl.vn/ai. Mỗi kết quả gồm dữ liệu, nguồn (tên, câu ghi nguồn, link, thời điểm) và câu miễn trừ.
 Gói: **Free** (mọi tài khoản) · **Beginner** · **Loyalty**. Tool ghi (thêm / sửa / xoá / tạo đơn) chỉ chạm tài khoản của chính người dùng.
 
 **Quy tắc với tool ghi:** chỉ gọi khi người dùng yêu cầu rõ; nhắc lại điều sắp làm (mã, số lượng, giá, điều kiện) trước khi gọi tool sửa / xoá / tạo đơn — client sẽ hỏi xác nhận, đừng gọi lặp khi bị từ chối. Không tự ý tạo cảnh báo, nhập lệnh hay tạo đơn mua.
@@ -98,7 +98,7 @@ Bài, ý tưởng và trả lời **hiện công khai ngay** dưới tên ngư�
 
 | Tool | Gói | Dùng khi | Tham số chính |
 |---|---|---|---|
-| `create_community_idea` | Free · ghi | Đăng nhận định về một mã kèm biểu đồ sống | `symbol`, `title`, `text`, `direction` long\|short\|neutral, `timeframe` D\|W, `levels` (giá, nhãn, loại), `trend_lines` |
+| `create_community_idea` | Free · ghi | Đăng nhận định về một mã kèm biểu đồ sống | `symbol`, `title`, `text`, `direction` (long, short hoặc neutral), `timeframe` (D hoặc W), `levels` (giá, nhãn, loại), `trend_lines` |
 | `create_community_post` | Free · ghi | Đăng bài thường | `text`, `symbols`, `topic`, `image_urls`, `quote_post_id` |
 | `reply_community_post` | Free · ghi | Trả lời bài hoặc bình luận | `post_id`, `text`, `reply_to_comment_id` |
 | `list_community_posts`, `get_community_post`, `list_community_topics` | Free | Đọc dòng bài, một bài kèm trả lời, tìm cộng đồng theo tên | `symbol`, `mine`, `post_id` |

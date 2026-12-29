@@ -1,7 +1,7 @@
 {
   "name": "hodl",
   "displayName": "HODL.VN",
-  "version": "1.5.1",
+  "version": "1.5.2",
   "description": "HODL.VN market data for Claude: Vietnamese stocks, VN-Index, foreign and proprietary investor flows, Vietnamese and world macro, ETF flows, forex, crypto, commodities and HODL.VN analysis — always cited. With the user's permission it can also manage their own HODL.VN watchlists, price alerts, portfolio and accumulation plans, publish posts, chart ideas and replies in the public HODL.VN community under their own name, and create checkout links (payment happens on hodl.vn). HODL.VN content is general market information that supports its training courses, for following the market and learning how to trade. It is not personal investment advice. HODL.VN is not paid to promote any security it covers and holds no positions in them. Dữ liệu cổ phiếu Việt Nam, vĩ mô, ETF, forex, crypto, hàng hoá từ HODL.VN.",
   "author": { "name": "HODL.VN", "url": "https://hodl.vn" },
   "homepage": "https://hodl.vn/ai",
