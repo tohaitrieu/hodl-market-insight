@@ -8,7 +8,7 @@
     {
       "name": "hodl",
       "source": "./plugins/hodl",
-      "description": "MCP server + research skill for HODL.VN market data, always cited."
+      "description": "MCP server + research skill for HODL.VN market data, always cited. General information, not personal investment advice; HODL.VN is not paid to promote any security and holds no positions in what it covers."
     }
   ]
 }

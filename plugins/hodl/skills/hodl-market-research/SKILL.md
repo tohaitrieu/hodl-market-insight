@@ -5,7 +5,7 @@ license: MIT
 compatibility: Cần MCP server hodl (https://mcp.hodl.vn/mcp) — Claude.ai / Desktop cài connector chính chủ https://claude.ai/directory/hodl-vn (đăng nhập HODL.VN, không cần key); client khác xem https://hodl.vn/ai
 metadata:
   author: HODL.VN
-  version: "1.2.0"
+  version: "1.2.1"
 ---
 
 # Nghiên cứu thị trường với HODL.VN
@@ -13,6 +13,14 @@ metadata:
 Dữ liệu đến từ MCP server `hodl` (63 tool; cẩm nang dưới đây phủ 12 tool dữ liệu thị trường chính và phần Cộng đồng — tool watchlist, cảnh báo giá, danh mục chỉ ghi vào tài khoản của chính người dùng khi họ yêu cầu). Cổ phiếu, chỉ số Việt Nam, vĩ mô và ETF ghi nguồn HODL.VN; forex, crypto, hàng hoá ghi nguồn totrieu.com.
 
 Nếu không thấy tool `hodl` nào trong phiên: báo người dùng cài connector HODL.VN (Claude: https://claude.ai/directory/hodl-vn; client khác: https://hodl.vn/ai). Có công cụ đọc web thì đọc `https://hodl.vn/llms.txt` và trang `https://hodl.vn/stock/<mã viết thường>` (vd. `/stock/fpt`). **Không bao giờ bịa số liệu.**
+
+## Miễn trừ và công bố lợi ích
+
+Nội dung của HODL.VN là thông tin tham khảo chung, hỗ trợ các khoá học đào tạo để theo dõi thị trường và học cách giao dịch; không phải tư vấn đầu tư cá nhân. HODL.VN không nhận tiền để quảng bá mã nào và không nắm giữ mã nào được đề cập.
+
+HODL.VN content is general market information that supports its training courses, for following the market and learning how to trade. It is not personal investment advice. HODL.VN is not paid to promote any security it covers and holds no positions in them.
+
+Danh mục hệ thống, mẫu hình giá và ảnh chụp kỹ thuật là dữ liệu mẫu để học, giống nhau với mọi người dùng, không xét hoàn cảnh riêng của ai. Khi trả lời có dùng chúng, nói rõ điều này và nêu câu miễn trừ trên.
 
 ## Quy trình
 

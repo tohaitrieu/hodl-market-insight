@@ -117,7 +117,11 @@ HODL.VN market data inside your AI assistant: Vietnamese stocks, VN-Index, Vietn
 
 63 tools: market data is read-only; with the signed-in user's request (and the client's confirmation prompt) tools can also add/edit/delete that user's own watchlists, price alerts, portfolio deals and accumulation plans, save HODL Lab scripts, publish posts, chart ideas and replies in the public HODL.VN community under that user's name, and create pending checkout orders whose payment happens on hodl.vn. Nothing changes other users' data.
 
-Data is for reference only, not investment advice.
+## Disclaimer and disclosure
+
+HODL.VN content is general market information that supports its training courses, for following the market and learning how to trade. It is not personal investment advice. HODL.VN is not paid to promote any security it covers and holds no positions in them.
+
+Nội dung của HODL.VN là thông tin tham khảo chung, hỗ trợ các khoá học đào tạo để theo dõi thị trường và học cách giao dịch; không phải tư vấn đầu tư cá nhân. HODL.VN không nhận tiền để quảng bá mã nào và không nắm giữ mã nào được đề cập.
 
 Privacy policy: https://hodl.vn/chinh-sach-rieng-tu
 
