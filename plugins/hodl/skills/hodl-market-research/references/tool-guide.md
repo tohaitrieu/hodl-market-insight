@@ -1,4 +1,4 @@
-# Cẩm nang 53 tool của MCP server hodl
+# Cẩm nang 63 tool của MCP server hodl
 
 Danh sách luôn cập nhật: https://hodl.vn/ai. Mỗi kết quả có dạng `{data, source{name, attribution, url, as_of}, disclaimer}`.
 Gói: **Free** (mọi tài khoản) · **Beginner** · **Loyalty**. Tool ghi (thêm / sửa / xoá / tạo đơn) chỉ chạm tài khoản của chính người dùng.
@@ -91,6 +91,19 @@ Tool tạo đơn chỉ tạo đơn **chờ** và trả link; người dùng tự
 | `create_accumulation_plan` | Beginner · ghi | Lưu kế hoạch để app nhắc mỗi kỳ | `name`, `cadence`, `start_date`, `legs`, `months` |
 | `update_accumulation_plan` | Beginner · ghi | Sửa / tạm dừng (`active: false`) kế hoạch; `legs` mới THAY THẾ toàn bộ | `plan_id` + trường cần đổi |
 | `delete_accumulation_plan` | Beginner · ghi | Xoá kế hoạch (lệnh đã ghi giữ nguyên) | `plan_id` |
+
+## Cộng đồng (hodl.vn/ideas)
+
+Bài, ý tưởng và trả lời **hiện công khai ngay** dưới tên người dùng: đưa nguyên văn cho họ đọc, chờ đồng ý rồi mới gọi. Hạn mức ngày: 10 bài, 100 trả lời, 30 ảnh.
+
+| Tool | Gói | Dùng khi | Tham số chính |
+|---|---|---|---|
+| `create_community_idea` | Free · ghi | Đăng nhận định về một mã kèm biểu đồ sống | `symbol`, `title`, `text`, `direction` long\|short\|neutral, `timeframe` D\|W, `levels` (giá, nhãn, loại), `trend_lines` |
+| `create_community_post` | Free · ghi | Đăng bài thường | `text`, `symbols`, `topic`, `image_urls`, `quote_post_id` |
+| `reply_community_post` | Free · ghi | Trả lời bài hoặc bình luận | `post_id`, `text`, `reply_to_comment_id` |
+| `list_community_posts`, `get_community_post`, `list_community_topics` | Free | Đọc dòng bài, một bài kèm trả lời, tìm cộng đồng theo tên | `symbol`, `mine`, `post_id` |
+| `create_image_upload_link` | Free · ghi | Lấy phiếu tải ảnh một lần cho bài | `count` |
+| `update_community_post`, `publish_community_post`, `delete_community_post` | Free · ghi | Sửa, hiện lại bài đang ẩn, xoá bài của chính người dùng (trong thời hạn cho phép) | `post_id` |
 
 ## HODL Lab (script Python chạy trong trình duyệt)
 

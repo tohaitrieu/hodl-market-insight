@@ -4,7 +4,7 @@ Dữ liệu thị trường HODL.VN ngay trong trợ lý AI: cổ phiếu Việt
 
 Repo gồm:
 
-- **MCP server** `hodl` — `https://mcp.hodl.vn/mcp` (53 tool: dữ liệu thị trường, BCTC, vĩ mô, ETF, crypto, bài phân tích; watchlist, cảnh báo giá, danh mục, tích sản của chính tài khoản).
+- **MCP server** `hodl` — `https://mcp.hodl.vn/mcp` (63 tool: dữ liệu thị trường, BCTC, vĩ mô, ETF, crypto, bài phân tích; watchlist, cảnh báo giá, danh mục, tích sản của chính tài khoản; đăng bài và ý tưởng lên Cộng đồng).
 - **Connector chính chủ trên Claude** — https://claude.ai/directory/hodl-vn
 - **Skill** `hodl-market-research` — dạy AI gọi tool đúng thứ tự, đọc đúng đơn vị, luôn dẫn nguồn.
 - **Plugin Claude Code** `hodl` — gói sẵn cả hai.
@@ -115,7 +115,7 @@ HODL.VN market data inside your AI assistant: Vietnamese stocks, VN-Index, Vietn
 2. Claude Code: `claude plugin marketplace add tohaitrieu/hodl-market-insight` then `claude plugin install hodl@hodl-market-insight`, then `/mcp` → hodl → Authenticate.
 3. Clients without OAuth (Cursor, VS Code, Gemini…): use a free API key (`Authorization: Bearer <key>`) or your personal connection URL from https://hodl.vn/tai-khoan/ket-noi-ai.
 
-53 tools: market data is read-only; with the signed-in user's request (and the client's confirmation prompt) tools can also add/edit/delete that user's own watchlists, price alerts, portfolio deals and accumulation plans, save HODL Lab scripts, and create pending checkout orders whose payment happens on hodl.vn. Nothing touches other users' data.
+63 tools: market data is read-only; with the signed-in user's request (and the client's confirmation prompt) tools can also add/edit/delete that user's own watchlists, price alerts, portfolio deals and accumulation plans, save HODL Lab scripts, publish posts, chart ideas and replies in the public HODL.VN community under that user's name, and create pending checkout orders whose payment happens on hodl.vn. Nothing changes other users' data.
 
 Data is for reference only, not investment advice.
 
